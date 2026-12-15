@@ -1,0 +1,1 @@
+private const string ConnectionString = "Server=test;Port=3306;Database=sergeev;users ID=root; Password=kit2025;";

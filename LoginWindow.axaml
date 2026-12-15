@@ -1,0 +1,24 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="sergeev_code.LoginWindow"
+        Title="Авторизация" Width="420" Height="440">
+    <StackPanel Margin="20" Spacing="10">
+        <TextBlock Text="Логин"/>
+        <TextBox Name="TxtLogin"/>
+
+        <TextBlock Text="Пароль"/>
+        <TextBox Name="TxtPassword" PasswordChar="*"/>
+
+        <TextBlock Text="Капча: решите пример"/>
+        <StackPanel Orientation="Horizontal" Spacing="8">
+            <TextBlock Name="LblCaptcha" FontSize="18" FontWeight="Bold"
+                       VerticalAlignment="Center" MinWidth="90"/>
+            <TextBox Name="TxtCaptcha" Width="100" Watermark="Ответ"/>
+            <Button Name="BtnRefreshCaptcha" Content="Обновить"
+                    Click="BtnRefreshCaptcha_Click"/>
+        </StackPanel>
+
+        <Button Name="BtnLogin" Content="Войти" Click="BtnLogin_Click"/>
+        <TextBlock Name="LblMessage" Foreground="Red" TextWrapping="Wrap"/>
+    </StackPanel>
+</Window>

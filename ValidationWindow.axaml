@@ -1,0 +1,16 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="sergeev_code.ValidationWindow"
+        Title="Валидация данных" Width="520" Height="240">
+    <StackPanel Margin="20" Spacing="12">
+        <StackPanel Orientation="Horizontal" Spacing="10">
+            <Button Name="BtnGetData" Content="Получить данные" Click="BtnGetData_Click"/>
+            <TextBox Name="TxtInn" Width="260"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" Spacing="10">
+            <Button Name="BtnSendResult" Content="Отправить результат теста" Click="BtnSendResult_Click"/>
+            <TextBlock Name="LblResult" VerticalAlignment="Center"/>
+        </StackPanel>
+    </StackPanel>
+</Window>
