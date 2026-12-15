@@ -1,0 +1,22 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+
+# Avalonia
+.avalonia-build-tasks/
+AppData/
+
+# NuGet
+packages/
+*.nupkg
+
+# System files
+.DS_Store
+Thumbs.db
